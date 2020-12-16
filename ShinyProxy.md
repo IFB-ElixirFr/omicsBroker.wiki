@@ -87,7 +87,7 @@ ENABLED="true"
 
 ``` bash
 nano /etc/cron.d/sysstat  
-
+```
 
 Replace `5-55/10 * * * * root command -v debian-sa1 > /dev/null && debian-sa1 1 1` with `*/2 * * * * root command -v debian-sa1 > /dev/null && debian-sa1 1 1`.
 
